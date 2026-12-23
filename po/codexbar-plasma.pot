@@ -1,0 +1,3901 @@
+# CodexBar Plasma translation template.
+# This file is distributed under the same license as the codexbar-plasma package.
+msgid ""
+msgstr ""
+"Project-Id-Version: codexbar-plasma\n"
+"Report-Msgid-Bugs-To: https://github.com/svcraftlab/plasma-ai-quota/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: contents/config/config.qml
+msgid "General"
+msgstr ""
+
+#: contents/config/config.qml contents/ui/components/ShareUsageWindow.qml
+#: contents/ui/components/SpendView.qml contents/ui/configPopup.qml
+#: contents/ui/configProviders.qml
+msgid "Providers"
+msgstr ""
+
+#: contents/config/config.qml
+msgid "Panel"
+msgstr ""
+
+#: contents/config/config.qml contents/ui/configPopup.qml
+msgid "Popup"
+msgstr ""
+
+#: contents/config/config.qml contents/ui/configNotifications.qml
+msgid "Notifications"
+msgstr ""
+
+#: contents/config/config.qml
+msgid "AI Insights (Beta)"
+msgstr ""
+
+#: contents/config/config.qml
+msgid "Diagnostics"
+msgstr ""
+
+#: contents/ui/components/AiInsightsCard.qml
+msgid "Choose an AI provider and model in the AI Insights settings."
+msgstr ""
+
+#: contents/ui/components/AiInsightsCard.qml
+#: contents/ui/components/AiInsightsView.qml
+msgid "Not enough current usage data for an insight yet."
+msgstr ""
+
+#: contents/ui/components/AiInsightsCard.qml
+msgid ""
+"The saved insight belongs to other settings or another language. Generate a "
+"new one when needed."
+msgstr ""
+
+#: contents/ui/components/AiInsightsCard.qml
+msgid "No insight generated yet."
+msgstr ""
+
+#: contents/ui/components/AiInsightsCard.qml
+msgid "Out of date"
+msgstr ""
+
+#: contents/ui/components/AiInsightsCard.qml
+msgid "Out of date, %1"
+msgstr ""
+
+#: contents/ui/components/AiInsightsCard.qml
+msgid "Configure…"
+msgstr ""
+
+#: contents/ui/components/AiInsightsCard.qml
+msgid "AI Insights"
+msgstr ""
+
+#: contents/ui/components/AiInsightsCard.qml
+msgid "Beta"
+msgstr ""
+
+#: contents/ui/components/AiInsightsCard.qml
+msgid "Generate insight"
+msgstr ""
+
+#: contents/ui/components/AiInsightsCard.qml
+msgid "Regenerate insight"
+msgstr ""
+
+#: contents/ui/components/AiInsightsCard.qml
+msgid "Generating insight…"
+msgstr ""
+
+#: contents/ui/components/AiInsightsCard.qml
+msgid "Open analysis"
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid "Set an API key in the AI Insights settings."
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid ""
+"The system wallet is unavailable. Unlock KWallet or check its Secret Service "
+"support."
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid "%1 rejected the API key. Update it in the AI Insights settings."
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid "The %1 account has insufficient credits or quota."
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid "%1 refused access to this model."
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid "%1 is limiting requests. Try again later."
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid ""
+"The selected model is unavailable, or no endpoint meets the privacy settings."
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid "The model rejected the request. It may not support structured output."
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid ""
+"No OpenRouter endpoint meets the model and privacy requirements right now."
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid "The request timed out."
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid "Could not reach Ollama. Check that it is running."
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid "Could not reach %1."
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid "The model declined to answer."
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid ""
+"The model ran out of room for its answer, often while reasoning. Try a model "
+"without reasoning."
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid "The model returned an answer in an unexpected format."
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid "Use an https:// Ollama address, or http:// only for this computer."
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid "Check the AI Insights model settings."
+msgstr ""
+
+#: contents/ui/components/AiInsightsMessages.qml
+msgid "%1 is temporarily unavailable."
+msgstr ""
+
+#: contents/ui/components/AiInsightsView.qml
+msgid "Generated %1"
+msgstr ""
+
+#: contents/ui/components/AiInsightsView.qml
+msgid "A new insight is generated automatically at most every %1 hour."
+msgid_plural "A new insight is generated automatically at most every %1 hours."
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/AiInsightsView.qml
+msgid "A new insight is generated only when you ask for one."
+msgstr ""
+
+#: contents/ui/components/AiInsightsView.qml
+msgid ""
+"Uses only quota, pace, incident, and 7-day spend and token data. Account "
+"names, projects, and paths are never sent."
+msgstr ""
+
+#: contents/ui/components/AiInsightsView.qml
+msgid "Back to %1"
+msgstr ""
+
+#: contents/ui/components/AiInsightsView.qml
+msgid "About this insight"
+msgstr ""
+
+#: contents/ui/components/CompactRepresentation.qml
+#: contents/ui/components/TaskbarQuotaProvider.qml
+msgid "Open %1"
+msgstr ""
+
+#: contents/ui/components/CompactRepresentation.qml
+#: contents/ui/components/CostLabels.qml contents/ui/components/CostText.qml
+#: contents/ui/components/InteractiveChart.qml
+#: contents/ui/components/PanelText.qml
+#: contents/ui/components/ProviderCostDetails.qml
+#: contents/ui/components/SpendView.qml contents/ui/configPopup.qml
+#: contents/ui/configProviders.qml contents/ui/main.qml
+#: scripts/smoke/Capture.qml
+msgid "%1: %2"
+msgstr ""
+
+#: contents/ui/components/CopyableValue.qml
+msgid "Copy value"
+msgstr ""
+
+#: contents/ui/components/CopyableValue.qml
+#: contents/ui/components/ShareUsageWindow.qml
+#: contents/ui/configDiagnostics.qml
+msgid "Copied"
+msgstr ""
+
+#: contents/ui/components/CostLabels.qml contents/ui/components/CostText.qml
+msgid "Latest"
+msgstr ""
+
+#: contents/ui/components/CostLabels.qml
+msgid "Total tokens"
+msgstr ""
+
+#: contents/ui/components/CostLabels.qml
+msgid "Input"
+msgstr ""
+
+#: contents/ui/components/CostLabels.qml
+msgid "Output"
+msgstr ""
+
+#: contents/ui/components/CostLabels.qml
+msgid "Cache read"
+msgstr ""
+
+#: contents/ui/components/CostLabels.qml
+msgid "Cache write"
+msgstr ""
+
+#: contents/ui/components/CostLabels.qml
+msgid "Peak: %1 - %2"
+msgstr ""
+
+#: contents/ui/components/CostLabels.qml
+msgid "Average/day: %1"
+msgstr ""
+
+#: contents/ui/components/CostLabels.qml
+msgid "Average: %1 / 1M tokens"
+msgstr ""
+
+#: contents/ui/components/CostMetricToggle.qml
+msgid "History metric"
+msgstr ""
+
+#: contents/ui/components/CostMetricToggle.qml
+#: contents/ui/components/CostText.qml
+#: contents/ui/components/ProviderCostSection.qml
+#: contents/ui/components/RateWindowLabels.qml contents/ui/main.qml
+msgid "Cost"
+msgstr ""
+
+#: contents/ui/components/CostMetricToggle.qml
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Tokens"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+#: contents/ui/components/ProviderCostDetails.qml
+#: contents/ui/components/ProviderCostSection.qml contents/ui/main.qml
+msgid "Today"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+#: contents/ui/components/ShareUsageWindow.qml
+#: contents/ui/components/SpendView.qml
+msgid "Month to date"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+#: contents/ui/components/ShareUsageWindow.qml
+#: contents/ui/components/SpendView.qml
+msgid "All history"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+#: contents/ui/components/ProviderCostDetails.qml
+msgid "Last 30 days"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "Last %1 day"
+msgid_plural "Last %1 days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/CostText.qml
+#: contents/ui/components/ProjectCostSection.qml
+#: contents/ui/components/ProviderCostSection.qml
+#: contents/ui/components/ShareUsageWindow.qml scripts/smoke/Capture.qml
+msgid "Tokens unavailable"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "%1 subtotal"
+msgstr ""
+
+#: contents/ui/components/CostText.qml scripts/smoke/Capture.qml
+msgid "%1 total"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "Codex dashboard"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "OpenAI API"
+msgstr ""
+
+#: contents/ui/components/CostText.qml contents/ui/components/ProviderNames.qml
+msgid "OpenRouter"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "Claude Admin"
+msgstr ""
+
+#: contents/ui/components/CostText.qml contents/ui/components/ProviderNames.qml
+msgid "Poe"
+msgstr ""
+
+#: contents/ui/components/CostText.qml contents/ui/components/ProviderNames.qml
+msgid "DeepSeek"
+msgstr ""
+
+#: contents/ui/components/CostText.qml contents/ui/components/ProviderNames.qml
+msgid "MiniMax"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "Z.ai"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "Code review remaining"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "Credits remaining"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "Plan"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "Signed in"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "7d"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "30d"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+#: contents/ui/components/ProviderCostDetails.qml
+msgid "This month"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "Top model"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "Usage mix"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "Latest dashboard day"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+#: contents/ui/components/ShareUsageWindow.qml
+#: contents/ui/components/TaskbarQuotaProvider.qml
+#, kde-format
+msgid "%1%"
+msgstr ""
+
+#: contents/ui/components/CostText.qml contents/ui/configDiagnostics.qml
+msgid "%1 (%2)"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+#: contents/ui/components/UsageWindowText.qml scripts/smoke/Capture.qml
+msgid "%1 (estimated)"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "%1 (partial)"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "%1 (approximate)"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "%1 token"
+msgid_plural "%1 tokens"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/CostText.qml
+msgid "%1 tokens"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "%1 request"
+msgid_plural "%1 requests"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/CostText.qml
+msgid "%1 requests"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "%1 point"
+msgid_plural "%1 points"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/CostText.qml
+msgid "%1 points"
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid ""
+"Local Antigravity history includes token totals. Dollar costs are "
+"unavailable."
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid ""
+"Estimated from local Codex logs, independently of the account selected in "
+"the widget."
+msgstr ""
+
+#: contents/ui/components/CostText.qml
+msgid "Estimated from local Claude logs."
+msgstr ""
+
+#: contents/ui/components/CostTrustNotice.qml
+msgid ""
+"Some usage in the selected range is unpriced or unmetered, so the displayed "
+"cost total is incomplete."
+msgstr ""
+
+#: contents/ui/components/CostTrustNotice.qml
+msgid ""
+"Some usage in the selected range is unpriced, so the displayed cost total is "
+"incomplete."
+msgstr ""
+
+#: contents/ui/components/CostTrustNotice.qml
+msgid ""
+"Some usage in the selected range is unmetered, so the displayed cost total "
+"is incomplete."
+msgstr ""
+
+#: contents/ui/components/CostTrustNotice.qml
+msgid "Some usage costs in the selected range are estimated."
+msgstr ""
+
+#: contents/ui/components/CostTrustNotice.qml
+msgid ""
+"%1 request in the selected range lacked final usage, so it is excluded from "
+"the displayed totals."
+msgid_plural ""
+"%1 requests in the selected range lacked final usage, so they are excluded "
+"from the displayed totals."
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/CostTrustNotice.qml
+msgid "The displayed range total is estimated from public list prices."
+msgstr ""
+
+#: contents/ui/components/CostTrustNotice.qml
+msgid "The displayed range total uses provider-metered cost data."
+msgstr ""
+
+#: contents/ui/components/CostTrustNotice.qml
+msgid ""
+"The displayed range total combines provider-metered cost data and public "
+"list-price estimates."
+msgstr ""
+
+#: contents/ui/components/CostTrustNotice.qml
+msgid "The source of the displayed range total could not be verified."
+msgstr ""
+
+#: contents/ui/components/CostTrustNotice.qml
+msgid "%1 %2"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml
+msgid "For connection checks, open Diagnostics in widget settings."
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml contents/ui/configGeneral.qml
+msgid "Retry"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml contents/ui/main.qml
+msgid "Settings…"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml scripts/smoke/Capture.qml
+msgid "Install and use CLI"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml
+msgid "Configure providers…"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml scripts/smoke/Capture.qml
+msgid "Overview"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml
+#: contents/ui/components/SpendView.qml
+msgid "Usage & Spend"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml
+#: contents/ui/components/SessionsView.qml scripts/smoke/Capture.qml
+msgid "Sessions"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml
+msgid "Show previous tabs"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml
+msgid "Show more tabs"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml
+msgid "Loading usage…"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml
+msgid "CodexBar CLI not found"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml
+msgid ""
+"Plasma could not run '%1'. Install or reuse a private official CLI for this "
+"widget and use it immediately. If your CLI is installed elsewhere, set its "
+"path in Settings > Diagnostics."
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml
+msgid "No provider data"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml
+msgid "Open Providers in widget settings to enable or set up a provider."
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml scripts/smoke/Capture.qml
+msgid "%2 of %1 provider"
+msgid_plural "%2 of %1 providers"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/FullRepresentation.qml
+#: contents/ui/components/ProviderHeader.qml contents/ui/configGeneral.qml
+#: contents/ui/main.qml
+msgid "Refresh"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml
+msgid "Hidden usage rows"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml contents/ui/configPopup.qml
+msgid "Restore"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml contents/ui/configPopup.qml
+msgid "Restore %1"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml
+#: contents/ui/components/ProviderCostDetails.qml
+#: contents/ui/components/RateWindowLabels.qml contents/ui/configPanel.qml
+msgid "Credits"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml
+msgid "Remaining: %1"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml
+msgid "Hidden detail sections"
+msgstr ""
+
+#: contents/ui/components/FullRepresentation.qml
+msgid "Usage dashboard"
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+msgid "Loading identified tokens timed out. Try again."
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+#: contents/ui/configDiagnostics.qml contents/ui/configProviders.qml
+#: contents/ui/controllers/AccountsController.qml
+#: contents/ui/controllers/CostController.qml
+#: contents/ui/controllers/ProviderRosterController.qml
+#: contents/ui/controllers/SessionsController.qml
+#: contents/ui/controllers/UsageController.qml
+msgid "codexbar response exceeded the supported size."
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+msgid ""
+"Could not start identified-token collection. Check codexbar and GNU timeout."
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+msgid ""
+"No selected source supplied identified Codex data. Check local history and "
+"SSH setup."
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+msgid ""
+"Could not load identified Codex data. Use codexbar 0.75.0 or later on each "
+"selected source."
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+msgid "Identified Codex tokens"
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml scripts/smoke/Capture.qml
+msgid ""
+"Manual subtotal of identified requests only. No prices; this is not account-"
+"wide usage."
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+msgid "%1 across %2"
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+msgid "No identified subtotal loaded."
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+msgid "UTC window: %1 to %2"
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+msgid "Last %1 UTC day"
+msgid_plural "Last %1 UTC days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+msgid "Source requested: this computer"
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+msgid "Sources requested: this computer + SSH"
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+msgid ""
+"Local data is unavailable. This subtotal contains the available SSH data "
+"only."
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+msgid ""
+"SSH data is unavailable. This subtotal contains the available local data "
+"only."
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+msgid "Some requests could not be included. This subtotal is partial."
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+msgid "Conflicts: %1; excluded: %2"
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+msgid "Load local subtotal"
+msgstr ""
+
+#: contents/ui/components/IdentifiedTokensSection.qml
+msgid "Load local + SSH subtotal"
+msgstr ""
+
+#: contents/ui/components/InteractiveChart.qml
+msgid "Use the arrow keys to inspect chart points"
+msgstr ""
+
+#: contents/ui/components/PanelRuleEditor.qml
+msgid "Show each provider meter"
+msgstr ""
+
+#: contents/ui/components/PanelRuleEditor.qml
+msgid "Show panel text"
+msgstr ""
+
+#: contents/ui/components/PanelRuleEditor.qml
+msgid "Always"
+msgstr ""
+
+#: contents/ui/components/PanelRuleEditor.qml
+msgid "Usage at least"
+msgstr ""
+
+#: contents/ui/components/PanelRuleEditor.qml
+msgid "Reset within"
+msgstr ""
+
+#: contents/ui/components/PanelRuleEditor.qml
+msgid "Forecast to run out"
+msgstr ""
+
+#: contents/ui/components/PanelRuleEditor.qml
+msgid "Minimum usage percent"
+msgstr ""
+
+#: contents/ui/components/PanelRuleEditor.qml
+msgid "Minutes before reset"
+msgstr ""
+
+#: contents/ui/components/PanelRuleEditor.qml
+msgid "%"
+msgstr ""
+
+#: contents/ui/components/PanelRuleEditor.qml
+msgid "min"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+#: contents/ui/components/PanelText.qml
+#: contents/ui/components/UsageWindowText.qml
+msgid "left"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+#: contents/ui/components/PanelText.qml
+#: contents/ui/components/UsageWindowText.qml scripts/smoke/Capture.qml
+msgid "used"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+#: contents/ui/components/UsageWindowText.qml scripts/smoke/Capture.qml
+msgid "%1% %2"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+#: contents/ui/components/PanelText.qml
+msgid "%1% %2 at pace"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+#: contents/ui/components/PanelText.qml
+msgid "%1% %2, behind pace"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+#: contents/ui/components/PanelText.qml
+#: contents/ui/components/ProviderCostSection.qml contents/ui/main.qml
+msgid "%1 - %2"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+#: contents/ui/components/UsageWindowText.qml contents/ui/configGeneral.qml
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+#: contents/ui/components/UsageWindowText.qml scripts/smoke/Capture.qml
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+#: contents/ui/components/ShareUsageWindow.qml
+#: contents/ui/components/SpendView.qml
+#: contents/ui/components/UsageWindowText.qml
+msgid "%1 day"
+msgid_plural "%1 days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+#: contents/ui/components/TaskbarQuotaProvider.qml
+#: contents/ui/components/UsageWindowText.qml
+msgid "Resets %1"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+#: contents/ui/components/TaskbarQuotaProvider.qml
+#: contents/ui/components/UsageWindowText.qml
+msgid "%1 min"
+msgid_plural "%1 min"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+#: contents/ui/components/TaskbarQuotaProvider.qml
+#: contents/ui/components/UsageWindowText.qml
+msgid "%1h %2m"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+#: contents/ui/components/UsageWindowText.qml
+msgid "%1h"
+msgid_plural "%1h"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+#: contents/ui/components/TaskbarQuotaProvider.qml
+#: contents/ui/components/UsageWindowText.qml
+msgid "%1d %2h"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+#: contents/ui/components/UsageWindowText.qml
+#, kde-format
+msgid "%1d"
+msgid_plural "%1d"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+msgid "Service incident"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml contents/ui/configPanel.qml
+msgid "Provider icon"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml contents/ui/configPanel.qml
+msgid "Primary"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml contents/ui/configPanel.qml
+msgid "Secondary"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml contents/ui/configPanel.qml
+msgid "Tertiary"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+msgid "%1: %2% %3"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+#: contents/ui/components/PanelText.qml
+#, kde-format
+msgid "%1cr"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+msgid "Panel preview"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+msgid "Normal"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+msgid "Near limit"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+msgid "No data"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+msgid "Preview scenario"
+msgstr ""
+
+#: contents/ui/components/PanelSettingsPreview.qml
+msgid "Example data. Panel changes appear here before you apply them."
+msgstr ""
+
+#: contents/ui/components/PanelText.qml
+msgid "Loading"
+msgstr ""
+
+#: contents/ui/components/PanelText.qml scripts/smoke/Capture.qml
+msgid "The source provides usage percentages; some details may be unavailable."
+msgstr ""
+
+#: contents/ui/components/PanelText.qml
+msgid "Refreshing usage…"
+msgstr ""
+
+#: contents/ui/components/PlainNote.qml
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "Close"
+msgstr ""
+
+#: contents/ui/components/ProjectCostSection.qml
+#: contents/ui/components/ProviderCostSection.qml
+#: contents/ui/components/ShareUsageWindow.qml scripts/smoke/Capture.qml
+msgid "Cost unavailable"
+msgstr ""
+
+#: contents/ui/components/ProjectCostSection.qml
+msgid "Projects"
+msgstr ""
+
+#: contents/ui/components/ProjectCostSection.qml
+msgid "API-rate estimates for the selected range, not billed amounts."
+msgstr ""
+
+#: contents/ui/components/ProjectCostSection.qml
+msgid "Local token usage for the selected range."
+msgstr ""
+
+#: contents/ui/components/ProjectCostSection.qml
+msgid ""
+"Some projects are omitted from this list. Provider totals include the full "
+"reported range."
+msgstr ""
+
+#: contents/ui/components/ProviderAccountsPanel.qml
+msgid "Accounts"
+msgstr ""
+
+#: contents/ui/components/ProviderAccountsPanel.qml
+msgid "Use default account"
+msgstr ""
+
+#: contents/ui/components/ProviderAccountsPanel.qml
+msgid "Reload accounts"
+msgstr ""
+
+#: contents/ui/components/ProviderAccountsPanel.qml
+msgid ""
+"CodexBar cannot switch accounts for this provider. Its default account is "
+"used."
+msgstr ""
+
+#: contents/ui/components/ProviderAccountsPanel.qml
+msgid ""
+"No named accounts are configured. The provider's default account is used."
+msgstr ""
+
+#: contents/ui/components/ProviderConfigRow.qml
+msgid "%1 - CodexBar default"
+msgstr ""
+
+#: contents/ui/components/ProviderConfigRow.qml
+msgid "Enable %1"
+msgstr ""
+
+#: contents/ui/components/ProviderCostDetails.qml
+msgid "Extra usage"
+msgstr ""
+
+#: contents/ui/components/ProviderCostDetails.qml
+msgid "Zen balance"
+msgstr ""
+
+#: contents/ui/components/ProviderCostDetails.qml
+msgid "Quota usage"
+msgstr ""
+
+#: contents/ui/components/ProviderCostDetails.qml
+msgid "API spend"
+msgstr ""
+
+#: contents/ui/components/ProviderCostDetails.qml
+msgid "Balance: %1"
+msgstr ""
+
+#: contents/ui/components/ProviderCostDetails.qml
+msgid "%1: %2 / %3"
+msgstr ""
+
+#: contents/ui/components/ProviderCostDetails.qml
+#, kde-format
+msgid "%1% used"
+msgstr ""
+
+#: contents/ui/components/ProviderCostDetails.qml
+msgid "Your spend: %1"
+msgstr ""
+
+#: contents/ui/components/ProviderCostDetails.qml
+msgid "Reset credits"
+msgstr ""
+
+#: contents/ui/components/ProviderCostDetails.qml
+msgid "%1 available"
+msgid_plural "%1 available"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/ProviderCostDetails.qml
+msgid "Monthly credit limit"
+msgstr ""
+
+#: contents/ui/components/ProviderCostDetails.qml
+msgid "Used: %1, remaining: %2 of %3"
+msgstr ""
+
+#: contents/ui/components/ProviderCostSection.qml
+msgid "%1 incomplete request excluded"
+msgid_plural "%1 incomplete requests excluded"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/ProviderCostSection.qml
+#: contents/ui/components/SpendView.qml
+msgid "Some local history is unavailable: %1"
+msgstr ""
+
+#: contents/ui/components/ProviderCostSection.qml
+msgid "Cost unavailable: %1"
+msgstr ""
+
+#: contents/ui/components/ProviderCostSection.qml
+#: contents/ui/components/SpendView.qml
+msgid "Daily cost history"
+msgstr ""
+
+#: contents/ui/components/ProviderCostSection.qml
+#: contents/ui/components/SpendView.qml
+msgid "Daily token history"
+msgstr ""
+
+#: contents/ui/components/ProviderCostSection.qml
+msgid "Hide details"
+msgstr ""
+
+#: contents/ui/components/ProviderCostSection.qml
+msgid "Show details"
+msgstr ""
+
+#: contents/ui/components/ProviderCostSection.qml
+msgid "Cost details"
+msgstr ""
+
+#: contents/ui/components/ProviderCostSection.qml
+msgid "Details for %1"
+msgstr ""
+
+#: contents/ui/components/ProviderCostSection.qml
+msgid "All days"
+msgstr ""
+
+#: contents/ui/components/ProviderCostSection.qml scripts/smoke/Capture.qml
+msgid "No model breakdown for this day."
+msgstr ""
+
+#: contents/ui/components/ProviderCostSection.qml scripts/smoke/Capture.qml
+msgid "No model breakdown for this period."
+msgstr ""
+
+#: contents/ui/components/ProviderCostSection.qml
+msgid "Model breakdown is partial."
+msgstr ""
+
+#: contents/ui/components/ProviderCostSection.qml
+msgid "Models"
+msgstr ""
+
+#: contents/ui/components/ProviderCostSection.qml
+msgid "at least %1"
+msgstr ""
+
+#: contents/ui/components/ProviderCostSection.qml
+msgid "Quota weeks"
+msgstr ""
+
+#: contents/ui/components/ProviderCostSection.qml
+msgid ""
+"The history is kept per day, so a day containing a reset counts toward one "
+"week only."
+msgstr ""
+
+#: contents/ui/components/ProviderCostSection.qml
+msgid "Cost history"
+msgstr ""
+
+#: contents/ui/components/ProviderDetailSection.qml
+msgid "Hide the %1 section"
+msgstr ""
+
+#: contents/ui/components/ProviderDetailSection.qml
+msgid "Usage chart"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Abacus AI"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Aerostack"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "ai&"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Aixy"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Alibaba"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Alibaba Token Plan"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Amp"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Antigravity"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Atlas Cloud"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Augment"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Azure OpenAI"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "AWS Bedrock"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Bifrost"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Chutes"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml contents/ui/configTaskbarQuota.qml
+msgid "Claude"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Claude Platform"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "ClawRouter"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "ClinePass"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Codebuff"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "CodeRabbit"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Codex"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Command Code"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Copilot"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Cosmic AI"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Crof"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "CrossModel"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Cursor"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Deepgram"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "DeepInfra"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Devin"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "DevPass"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Doubao"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "ElevenLabs"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Exa"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Droid"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "fal"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Fireworks"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "FLORA"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Future AGI"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Munito"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Gemini"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "GitKraken AI"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Grok"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Groq"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Helmcode"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Hugging Face"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Charm Hyper"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "IBM Bob"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "JetBrains AI"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Kilo"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Kimi Code"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Kimi K2 (unofficial)"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Kiro"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Langdock"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Linkup"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "LiteLLM"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "LithosAI"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "llmman"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "LLM Proxy"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "LongCat"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Manus"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Xiaomi MiMo"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Mistral"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Moonshot / Kimi Open Platform"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Muse Code"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Muse (muse.ai)"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Neuralwatt"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Nous Portal"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Notion AI"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Ollama"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "OpenAI"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "OpenCode"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "OpenCode Go"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Parallel"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Perplexity"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Pi"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Qoder"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Qwen Cloud"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Raycast"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Replicate"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Sail Research"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Sakana AI"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Sofya"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "StepFun"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "sub2api"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Synthetic"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "T3 Chat"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Tavily"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "TinyApi"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "TypeSafe"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "v0"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Venice"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Vercel AI Gateway"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Vertex AI"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Warp"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Wayfinder"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Windsurf"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "WorkBuddy"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "xAI"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "X API"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "xKiro"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "z.ai / GLM"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "Zed"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "ZenMux"
+msgstr ""
+
+#: contents/ui/components/ProviderNames.qml
+msgid "ZoomMate"
+msgstr ""
+
+#: contents/ui/components/ProviderNotificationText.qml
+msgid "%1 status issue"
+msgstr ""
+
+#: contents/ui/components/ProviderNotificationText.qml
+msgid "%1 is %2% used"
+msgstr ""
+
+#: contents/ui/components/ProviderNotificationText.qml
+msgid "%1 quota critical"
+msgstr ""
+
+#: contents/ui/components/ProviderNotificationText.qml
+msgid "%1 quota warning"
+msgstr ""
+
+#: contents/ui/components/ProviderNotificationText.qml
+msgid "%1 pace warning"
+msgstr ""
+
+#: contents/ui/components/ProviderNotificationText.qml
+msgid "%1 may run out in %2"
+msgstr ""
+
+#: contents/ui/components/ProviderNotificationText.qml
+msgid "%1 limit reset"
+msgstr ""
+
+#: contents/ui/components/ProviderNotificationText.qml
+msgid "%1 is back to %2% used"
+msgstr ""
+
+#: contents/ui/components/ProviderUsageRow.qml
+msgid "Hide the %1 row"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "5-hour"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Amp Free"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Gemini Models"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Status"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Budget"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Monthly credits"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Premium"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Total"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Plan credits"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml contents/ui/configPanel.qml
+msgid "Standard"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Requests"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Pro"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Weekly"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Memory"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Prompts"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Spend"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "API key limit"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Points"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Daily free tokens"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Edit predictions"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Session"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Secondary budget"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Claude and GPT"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Balance"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Deployment"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Chat"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Auto"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Premium weekly"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Rate limit"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Flash"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "On-demand"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Kilo Pass"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Bonus"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Window"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Add-on credits"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Billing cycle"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Monthly"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Sonnet"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "API"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Flash Lite"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml
+msgid "Opus"
+msgstr ""
+
+#: contents/ui/components/RateWindowLabels.qml contents/ui/main.qml
+msgid "Usage"
+msgstr ""
+
+#: contents/ui/components/SessionLabels.qml
+msgid "Session %1"
+msgstr ""
+
+#: contents/ui/components/SessionLabels.qml
+msgid "Untitled session"
+msgstr ""
+
+#: contents/ui/components/SessionLabels.qml
+msgid "Command line"
+msgstr ""
+
+#: contents/ui/components/SessionLabels.qml
+msgid "Desktop app"
+msgstr ""
+
+#: contents/ui/components/SessionLabels.qml
+msgid "IDE"
+msgstr ""
+
+#: contents/ui/components/SessionLabels.qml contents/ui/configDiagnostics.qml
+#: contents/ui/main.qml
+msgid "Unknown"
+msgstr ""
+
+#: contents/ui/components/SessionLabels.qml
+msgid "Active"
+msgstr ""
+
+#: contents/ui/components/SessionLabels.qml
+msgid "Idle"
+msgstr ""
+
+#: contents/ui/components/SessionLabels.qml
+msgid "Running"
+msgstr ""
+
+#: contents/ui/components/SessionLabels.qml
+msgid "Working"
+msgstr ""
+
+#: contents/ui/components/SessionsView.qml
+msgid "%1 local session"
+msgid_plural "%1 local sessions"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/SessionsView.qml
+msgid "Refresh sessions"
+msgstr ""
+
+#: contents/ui/components/SessionsView.qml
+msgid "No local agent sessions found"
+msgstr ""
+
+#: contents/ui/components/SessionsView.qml
+msgid "Sessions appear after a supported local CLI starts recording them."
+msgstr ""
+
+#: contents/ui/components/SessionsView.qml
+msgid "Copy session name"
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid ""
+"Some data is missing, incomplete, or estimated. Unavailable amounts are not "
+"zero."
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid ""
+"Created locally. Only aggregate usage is included. Costs are usage "
+"estimates, not subscription fees."
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "Created %1"
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "Estimated usage cost"
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "Top models by tokens"
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+#: contents/ui/components/SpendView.qml
+msgid "Share AI usage"
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "Unavailable"
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "%1 more provider included in totals"
+msgid_plural "%1 more providers included in totals"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "%1 more model not shown"
+msgid_plural "%1 more models not shown"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "Could not create the image. Try again."
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "Image copied"
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "Choose a local PNG file."
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "Could not save the image. Choose another location."
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "Image saved"
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "Save usage image"
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "PNG image (*.png)"
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "Tracked tokens"
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "Copy image"
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "Copy statistics"
+msgstr ""
+
+#: contents/ui/components/ShareUsageWindow.qml
+msgid "Save PNG…"
+msgstr ""
+
+#: contents/ui/components/SpendView.qml
+msgid "7 days"
+msgstr ""
+
+#: contents/ui/components/SpendView.qml
+msgid "30 days"
+msgstr ""
+
+#: contents/ui/components/SpendView.qml
+msgid "90 days"
+msgstr ""
+
+#: contents/ui/components/SpendView.qml
+msgid "Refresh local history"
+msgstr ""
+
+#: contents/ui/components/SpendView.qml
+msgid "History"
+msgstr ""
+
+#: contents/ui/components/SpendView.qml
+msgid "History range"
+msgstr ""
+
+#: contents/ui/components/SpendView.qml
+msgid "Local history is unavailable: %1"
+msgstr ""
+
+#: contents/ui/components/SpendView.qml
+msgid ""
+"The cost subtotal and charts use %1. Providers reporting another currency "
+"remain separate below. Token figures include every provider."
+msgstr ""
+
+#: contents/ui/components/SpendView.qml
+msgid ""
+"Local history is still being collected, so early days may be incomplete."
+msgstr ""
+
+#: contents/ui/components/SpendView.qml
+msgid "No daily token history is available for this range."
+msgstr ""
+
+#: contents/ui/components/SpendView.qml
+msgid ""
+"No daily cost history is available for this range. Try Tokens to check for "
+"token-only history."
+msgstr ""
+
+#: contents/ui/components/SpendView.qml
+msgid "No local token or cost history"
+msgstr ""
+
+#: contents/ui/components/SpendView.qml
+msgid "History appears for providers supported by the codexbar cost command."
+msgstr ""
+
+#: contents/ui/components/SpendView.qml
+msgid "Activity heatmap"
+msgstr ""
+
+#: contents/ui/components/StatusComponentsList.qml
+msgctxt "Status of one service component"
+msgid "Operational"
+msgstr ""
+
+#: contents/ui/components/StatusComponentsList.qml
+msgctxt "Status of one service component"
+msgid "Degraded performance"
+msgstr ""
+
+#: contents/ui/components/StatusComponentsList.qml
+msgctxt "Status of one service component"
+msgid "Partial outage"
+msgstr ""
+
+#: contents/ui/components/StatusComponentsList.qml
+msgctxt "Status of one service component"
+msgid "Major outage"
+msgstr ""
+
+#: contents/ui/components/StatusComponentsList.qml
+msgctxt "Status of one service component"
+msgid "Under maintenance"
+msgstr ""
+
+#: contents/ui/components/StatusComponentsList.qml
+msgctxt "Status of one service component"
+msgid "Unknown"
+msgstr ""
+
+#: contents/ui/components/StatusComponentsList.qml
+msgid "Loading service status…"
+msgstr ""
+
+#: contents/ui/components/StatusComponentsList.qml
+msgid "Service status is unavailable."
+msgstr ""
+
+#: contents/ui/components/StatusComponentsList.qml
+msgid "Open Status Page"
+msgstr ""
+
+#: contents/ui/components/TaskbarQuotaProvider.qml
+#: contents/ui/components/UsageWindowText.qml
+msgid "now"
+msgstr ""
+
+#: contents/ui/components/TimeLabels.qml
+msgctxt ""
+"Full regional date %1 and clock time %2 for a subscription renewal or "
+"expiration"
+msgid "%1, %2"
+msgstr ""
+
+#: contents/ui/components/TimeLabels.qml
+msgctxt "Abbreviated weekday %1 and clock time %2, such as Wed 14:30"
+msgid "%1 %2"
+msgstr ""
+
+#: contents/ui/components/TimeLabels.qml
+msgctxt ""
+"Abbreviated month %1, day of the month %2 and clock time %3, such as Oct 7, "
+"14:30"
+msgid "%1 %2, %3"
+msgstr ""
+
+#: contents/ui/components/UsageWindowText.qml scripts/smoke/Capture.qml
+msgid "%1 (confidence unknown)"
+msgstr ""
+
+#: contents/ui/components/UsageWindowText.qml scripts/smoke/Capture.qml
+msgid "Estimated usage; not a measured account quota."
+msgstr ""
+
+#: contents/ui/components/UsageWindowText.qml
+msgid "Usage confidence is unknown; account quota is unverified."
+msgstr ""
+
+#: contents/ui/components/UsageWindowText.qml
+msgid "On pace"
+msgstr ""
+
+#: contents/ui/components/UsageWindowText.qml scripts/smoke/Capture.qml
+#, kde-format
+msgid "%1% in deficit"
+msgstr ""
+
+#: contents/ui/components/UsageWindowText.qml
+#, kde-format
+msgid "%1% in reserve"
+msgstr ""
+
+#: contents/ui/components/UsageWindowText.qml scripts/smoke/Capture.qml
+#, kde-format
+msgid "Expected %1% used"
+msgstr ""
+
+#: contents/ui/components/UsageWindowText.qml
+msgid "Lasts until reset"
+msgstr ""
+
+#: contents/ui/components/UsageWindowText.qml scripts/smoke/Capture.qml
+msgid "Runs out in %1"
+msgstr ""
+
+#: contents/ui/components/UsageWindowText.qml
+msgid "Runs out now"
+msgstr ""
+
+#: contents/ui/config/ProviderDescriptorField.qml
+msgid "Not configured"
+msgstr ""
+
+#: contents/ui/config/ProviderDescriptorField.qml
+msgid "Set…"
+msgstr ""
+
+#: contents/ui/config/ProviderDescriptorField.qml
+msgid "Set %1"
+msgstr ""
+
+#: contents/ui/config/ProviderDescriptorField.qml
+#: contents/ui/configProviders.qml
+msgid "Save"
+msgstr ""
+
+#: contents/ui/config/ProviderDescriptorField.qml
+msgid "Save %1"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "%1 API key for CodexBar AI Insights"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "API key saved in the system wallet."
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "The API key contains unsupported characters."
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "kdialog is required to enter an API key."
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Could not save the API key. The system wallet is unavailable."
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "API key removed from the system wallet."
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Could not remove the API key. The system wallet is unavailable."
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Connection works. %1 model available."
+msgid_plural "Connection works. %1 models available."
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/configAiInsights.qml
+msgid ""
+"Connection works, but %1 is not in the list of models usable for AI "
+"Insights. Choose a listed model."
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid ""
+"Connection works, and %1 is in the list of models usable for AI Insights."
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid ""
+"Zero Data Retention routing is checked only when an insight is generated."
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Enable AI Insights"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid ""
+"Shows a short AI-generated summary of your usage in Overview. Nothing is "
+"sent and no AI service is contacted while this is off."
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Model"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "AI provider:"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Ollama (local)"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Ollama address:"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "API key:"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Stored in the system wallet"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Not set"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "System wallet unavailable"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Replace…"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml contents/ui/configProviders.qml
+msgid "Set API key…"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Remove"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Model:"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Test connection"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+#: contents/ui/controllers/CliUpdateController.qml
+#: contents/ui/controllers/ManagedCliController.qml
+msgid "Checking…"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Waiting for the API key dialog…"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Use only Zero Data Retention endpoints"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid ""
+"Generation uses the Ollama service on this computer. Usage statistics stay "
+"on this device."
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid ""
+"Aggregated usage statistics are sent to the Ollama service at this address. "
+"Remote addresses must use https://."
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid ""
+"Only aggregated usage statistics are sent to %1: quotas, reset times, pace "
+"forecasts, and weekly spending and tokens per provider. Never account names, "
+"emails, projects, file paths, or prompts."
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid ""
+"Requests are billed to your OpenAI API account. A ChatGPT subscription does "
+"not include API credits."
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid ""
+"Requests are billed to your OpenRouter credits, at the price of the model "
+"you choose. Providers that may collect data are never used."
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Generation"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Frequency:"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Only on request"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Every 6 hours"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Every 12 hours"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Daily"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid ""
+"Use the button on the AI Insights card to generate on request. Automatic "
+"generation never runs more often than the chosen interval, and ordinary "
+"usage refreshes do not trigger it."
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Saved insight:"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Clear"
+msgstr ""
+
+#: contents/ui/configAiInsights.qml
+msgid "Clear saved insight"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Set the codexbar command path above."
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Support checks timed out. Partial results remain available."
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Support checks failed. Partial results remain available."
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Diagnostic command timed out. Try again."
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "No diagnostic output."
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml contents/ui/configProviders.qml
+#: contents/ui/controllers/ProviderRosterController.qml
+msgid "codexbar exited with code %1"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml contents/ui/configProviders.qml
+#: contents/ui/controllers/AccountsController.qml
+#: contents/ui/controllers/CostController.qml
+#: contents/ui/controllers/SessionsController.qml
+#: contents/ui/controllers/UsageController.qml contents/ui/main.qml
+msgid "codexbar command failed."
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Support report"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid ""
+"Collect an offline report to paste into an issue. Includes versions, CLI "
+"installation details, enabled provider IDs, the latest Diagnostics error and "
+"module checks. Filesystem paths and recognized credentials are omitted; "
+"review the preview before sharing."
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Collect support report"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Collecting…"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Copy report"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Report preview"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Connection"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Command path:"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Use PATH"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Versions"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "CodexBar Plasma:"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "CodexBar CLI:"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Resolved command:"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+#: contents/ui/controllers/CliUpdateController.qml
+msgid "Not checked"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Not found"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "System CLI (PATH):"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml contents/ui/configGeneral.qml
+#: contents/ui/controllers/CliUpdateController.qml
+msgid "Could not identify the installed CLI version."
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Check versions"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid ""
+"This checks installed versions only. Check upstream CLI releases in "
+"General / CLI updates."
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Advanced provider override"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid ""
+"These options pin the widget to one provider or one source. Leave them blank "
+"to follow the providers enabled on the Providers page."
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Provider:"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Provider id (blank = all enabled)"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Source:"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Provider default (blank)"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml contents/ui/configProviders.qml
+msgid "Provider diagnostics"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid ""
+"Run redacted CodexBar CLI diagnostics from Plasma. The diagnostic command "
+"omits raw tokens, cookies, auth headers, emails, account IDs, org IDs, raw "
+"responses, and billing-history records."
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Diagnostic provider:"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "all"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Run redacted diagnostics"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "List providers"
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Diagnostic output appears here."
+msgstr ""
+
+#: contents/ui/configDiagnostics.qml
+msgid "Diagnostic output"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Last checked: never"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Last checked: %1"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Usage refresh:"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "No periodic refresh"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Custom"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Custom interval (seconds):"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Refresh when opening the popup"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid ""
+"Refreshes quota data when needed, including when periodic refresh is "
+"disabled."
+msgstr ""
+
+#: contents/ui/configGeneral.qml scripts/smoke/Capture.qml
+msgid "Fetch provider service status"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Required for status incident notifications."
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Privacy"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Hide personal information"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid ""
+"Hides account identities and project or session names in the panel, popup "
+"and tooltips. Saved data is unchanged."
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Usage history"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Load local usage and spend history"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "History window (days):"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Show identified Codex token subtotal"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid ""
+"Manual loads in Usage & Spend only. Requires codexbar 0.75.0 or later. "
+"Prices are unavailable; this is not account-wide usage."
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Identified window (days):"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Optional SSH host:"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "SSH alias or user@host"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Enter one SSH alias or user@host without spaces or command options."
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid ""
+"SSH runs only with the separate local + SSH button. Configure authentication "
+"and trusted host keys beforehand; no SSH prompts are shown."
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Updates"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Check for widget updates"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Check every (hours):"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Notify when a widget update is available"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Install widget updates automatically"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Check for widget updates now"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Install update %1"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Last update status: %1"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "CLI updates"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Check upstream CLI releases daily"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Notify when a CLI release is available"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid ""
+"Checks GitHub for official releases. Update external installations through "
+"their original installation method."
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Check CLI releases now"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+#: contents/ui/controllers/UpdateNotificationsController.qml
+msgid "Open release page"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Managed CLI"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid ""
+"Install a private copy for this widget. System and package-manager "
+"installations remain available. Apply settings to use the selected copy."
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Update now"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Install and select managed CLI"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Use managed CLI"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid ""
+"The selected %1 %2 keeps working outside the widget. Installing creates a "
+"second private copy and switches the widget to it; updates through the "
+"original method will no longer affect the widget."
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Install second copy"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Keep current CLI"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Automatically update the managed CLI daily"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Restore previous version (%1)"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Defaults"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid ""
+"Restore every widget setting. Provider accounts and CodexBar CLI "
+"configuration are not changed."
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid "Restore all defaults"
+msgstr ""
+
+#: contents/ui/configGeneral.qml
+msgid ""
+"Default values are ready. Select Apply or OK to save them, or Cancel to keep "
+"the current settings."
+msgstr ""
+
+#: contents/ui/configNotifications.qml
+msgid "Quota warnings"
+msgstr ""
+
+#: contents/ui/configNotifications.qml
+msgid "Quota warning (% used):"
+msgstr ""
+
+#: contents/ui/configNotifications.qml
+msgid "Quota critical (% used):"
+msgstr ""
+
+#: contents/ui/configNotifications.qml
+msgid "Thresholds also set warning colors and markers on usage meters."
+msgstr ""
+
+#: contents/ui/configNotifications.qml
+msgid "Color preview:"
+msgstr ""
+
+#: contents/ui/configNotifications.qml
+#, kde-format
+msgid "Warning from %1%"
+msgstr ""
+
+#: contents/ui/configNotifications.qml
+#, kde-format
+msgid "Critical from %1%"
+msgstr ""
+
+#: contents/ui/configNotifications.qml
+msgid "Enable Plasma notifications"
+msgstr ""
+
+#: contents/ui/configNotifications.qml
+msgid "Notify quota warnings"
+msgstr ""
+
+#: contents/ui/configNotifications.qml
+msgid "Notify predicted quota exhaustion"
+msgstr ""
+
+#: contents/ui/configNotifications.qml
+msgid "Uses the pace forecast reported by codexbar."
+msgstr ""
+
+#: contents/ui/configNotifications.qml
+msgid "Notify limit resets"
+msgstr ""
+
+#: contents/ui/configNotifications.qml
+msgid "Notify status incidents"
+msgstr ""
+
+#: contents/ui/configNotifications.qml
+msgid ""
+"Enable provider service status in General to receive incident notifications."
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "All enabled providers"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "No providers selected"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "%1 provider selected"
+msgid_plural "%1 providers selected"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/configPanel.qml
+msgid "Provider name"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Provider name, usage text and credits are hidden"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Quota: %1"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Custom element order"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "%1 visibility rule"
+msgid_plural "%1 visibility rules"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/configPanel.qml
+msgid "Highest-usage provider selected automatically"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Automatic quotas, default order, no conditions"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Service status"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Usage text"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Provider meters"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Appearance"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Panel style:"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Colored provider icons"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Minimal"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Monochrome provider icons"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Quota capsules keep their warning colors in both styles."
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Contents"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Additional information"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Collapse options. %1"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Expand options. %1"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "For the selected provider, in horizontal panels."
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Text format:"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Percent used"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Percent left"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Pace"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Shows the expected used or left percentage at this point in the window."
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Usage and pace"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Shows current usage alongside the expected used or left percentage."
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Reset time"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Appears when the provider supplies a reset time."
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Run-out forecast"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Appears only when the quota is forecast to run out before reset."
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Use monochrome icons and meters only"
+msgstr ""
+
+#: contents/ui/configPanel.qml contents/ui/configTaskbarQuota.qml
+msgid "Panel providers"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid ""
+"Choose the providers shown in the panel. The popup keeps every enabled "
+"provider."
+msgstr ""
+
+#: contents/ui/configPanel.qml contents/ui/configPopup.qml
+msgid "Loading providers…"
+msgstr ""
+
+#: contents/ui/configPanel.qml contents/ui/configPopup.qml
+msgid "No enabled providers available."
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Use all enabled providers automatically"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Quota, order and visibility"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Panel quota:"
+msgstr ""
+
+#: contents/ui/configPanel.qml contents/ui/configProviders.qml
+msgid "Automatic"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid ""
+"Automatic meters show primary and secondary quotas. Choose a quota to show "
+"one capsule. Unavailable quotas are omitted."
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Element order:"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "%1."
+msgstr ""
+
+#: contents/ui/configPanel.qml contents/ui/configPopup.qml
+msgid "Move %1 up"
+msgstr ""
+
+#: contents/ui/configPanel.qml contents/ui/configPopup.qml
+msgid "Move %1 down"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid ""
+"The default order groups text with its provider's meters. Custom orders "
+"place them separately."
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Panel visibility"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Show panel text:"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Show each meter:"
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid ""
+"A provider meter appears when either displayed quota matches its condition. "
+"The text condition also applies to the provider name and credits. Missing "
+"data does not satisfy a condition."
+msgstr ""
+
+#: contents/ui/configPanel.qml
+msgid "Auto-select highest-usage provider"
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Extra window %1"
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Usage details"
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Show usage as percent used"
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Show reset times as clock time"
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Show quota warnings on usage meters"
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Show pace forecasts"
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Show credits and reset credits"
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Show provider details and charts"
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Show text labels in the tab bar"
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Show provider changelog links"
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Hidden detail sections:"
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "None. Hide a titled section with its button in the popup."
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid ""
+"Restore individual sections in the popup, or all sections for a provider "
+"here."
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Restore all"
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Restore all sections for %1"
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Hidden usage rows:"
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "None. Hide a usage row with its button in the popup."
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Hidden rows stay out of the popup's provider tabs only."
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Provider order:"
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Overview providers:"
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Choose up to %1 provider"
+msgid_plural "Choose up to %1 providers"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/configPopup.qml
+msgid "No enabled providers available for Overview."
+msgstr ""
+
+#: contents/ui/configPopup.qml
+msgid "Use first %1 providers automatically"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+#: contents/ui/controllers/ProviderRosterController.qml
+msgid "Set the codexbar command path in Diagnostics."
+msgstr ""
+
+#: contents/ui/configProviders.qml
+#: contents/ui/controllers/ProviderRosterController.qml
+msgid "Could not parse codexbar provider JSON: %1"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Could not parse codexbar diagnostics: %1"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Could not parse codexbar response: %1"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "codexbar command timed out. Try again."
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "codexbar did not return diagnostics."
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "codexbar did not return command data."
+msgstr ""
+
+#: contents/ui/configProviders.qml
+#: contents/ui/controllers/ProviderRosterController.qml
+#: contents/ui/controllers/UsageController.qml
+msgid "codexbar did not return provider data."
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "API key for %1"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+#: contents/ui/controllers/ProviderRosterController.qml
+msgid "Loading providers timed out. Try again."
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Loading provider diagnostics timed out. Try again."
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "%1 command timed out. Try again."
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "%1 setting saved"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "%1 saved"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "%1 API key saved"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "%1 returned an unsupported URL."
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "%1 action completed"
+msgstr ""
+
+#: contents/ui/configProviders.qml contents/ui/main.qml
+msgid "Docs"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Dashboard"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Account"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Login"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Provider id"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Disabled"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Enabled"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "State"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "CodexBar default"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "API key setup"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Supported"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Use provider login/source"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Source"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Fetch error"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Source mode"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Auth modes"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Auth configured"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "No"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Yes"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Fetch attempts"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Settings keys"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Inspect redacted settings to view source and authentication details"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "%1 returned an unsupported descriptor command."
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "%1 secrets must be set through the secure prompt."
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "%1 for %2"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Clear filters"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Search providers"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Reload"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Reload provider list"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "All providers"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid ""
+"CodexBar saves provider changes immediately. Apply and Cancel affect widget "
+"settings only."
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "%1 - disabled"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "%1 - enabled"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Settings and diagnostics"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Inspect redacted settings"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid ""
+"Other editable provider options require CodexBar descriptors, which this "
+"version does not expose."
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid ""
+"This CodexBar version does not expose editable provider options. Enable/"
+"disable, supported API key setup, provider links, and redacted diagnostics "
+"remain available."
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid ""
+"Editable provider options come from CodexBar. Redacted source and "
+"authentication details are available on request."
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Web"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Choose a source"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid ""
+"Choose a source to save. CodexBar validates support for this provider; "
+"Automatic clears its saved override. The source override in Diagnostics "
+"takes precedence in the widget."
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Provider options"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "CLI commands"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "%1 matching provider"
+msgid_plural "%1 matching providers"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/configProviders.qml
+msgid "%1 provider enabled"
+msgid_plural "%1 providers enabled"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/configProviders.qml
+msgid "No providers reported"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "codexbar did not return any providers."
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "No matching providers"
+msgstr ""
+
+#: contents/ui/configProviders.qml
+msgid "Try another search or choose a different filter."
+msgstr ""
+
+#: contents/ui/configTaskbarQuota.qml
+msgid "Bar width:"
+msgstr ""
+
+#: contents/ui/configTaskbarQuota.qml
+msgid "Bar height:"
+msgstr ""
+
+#: contents/ui/configTaskbarQuota.qml
+msgid "Show percentages"
+msgstr ""
+
+#: contents/ui/configTaskbarQuota.qml
+msgid "Show used quota instead of remaining"
+msgstr ""
+
+#: contents/ui/controllers/AccountsController.qml
+#: contents/ui/controllers/SessionsController.qml
+#: contents/ui/controllers/UsageController.qml
+msgid "Set the codexbar command path in widget settings."
+msgstr ""
+
+#: contents/ui/controllers/AccountsController.qml
+msgid "codexbar did not return account data."
+msgstr ""
+
+#: contents/ui/controllers/AccountsController.qml
+msgid "Could not parse codexbar account JSON: %1"
+msgstr ""
+
+#: contents/ui/controllers/AccountsController.qml
+msgid "Could not read a codexbar account record: %1"
+msgstr ""
+
+#: contents/ui/controllers/AccountsController.qml
+msgid "Loading accounts timed out. Try again."
+msgstr ""
+
+#: contents/ui/controllers/CliUpdateController.qml
+msgid ""
+"Managed by this widget. Install updates or restore the previous version in "
+"Managed CLI below."
+msgstr ""
+
+#: contents/ui/controllers/CliUpdateController.qml
+msgid ""
+"Managed by this widget. Install updates or restore the previous version in "
+"General."
+msgstr ""
+
+#: contents/ui/controllers/CliUpdateController.qml
+msgid "Managed by Homebrew. Update through Homebrew."
+msgstr ""
+
+#: contents/ui/controllers/CliUpdateController.qml
+msgid ""
+"Managed by %1. Update through your package manager; its version may lag "
+"behind upstream."
+msgstr ""
+
+#: contents/ui/controllers/CliUpdateController.qml
+msgid "External installation. Update using your original installation method."
+msgstr ""
+
+#: contents/ui/controllers/CliUpdateController.qml
+msgid "Upstream CLI %1 is available. Installed: %2."
+msgstr ""
+
+#: contents/ui/controllers/CliUpdateController.qml
+msgid "CLI %1 is current or newer than the latest stable release."
+msgstr ""
+
+#: contents/ui/controllers/CliUpdateController.qml
+msgid "CodexBar CLI not found."
+msgstr ""
+
+#: contents/ui/controllers/CliUpdateController.qml
+msgid ""
+"Latest stable CLI: %1. The installed version cannot be compared "
+"automatically."
+msgstr ""
+
+#: contents/ui/controllers/CliUpdateController.qml
+msgid "Could not check CLI releases. Try again later."
+msgstr ""
+
+#: contents/ui/controllers/CostController.qml
+msgid "Some cost data could not be refreshed."
+msgstr ""
+
+#: contents/ui/controllers/CostController.qml
+msgid "Month to date and All history need codexbar 0.67.0 or later."
+msgstr ""
+
+#: contents/ui/controllers/CostController.qml
+msgid "codexbar cost did not return JSON."
+msgstr ""
+
+#: contents/ui/controllers/CostController.qml
+msgid "Could not parse codexbar cost JSON: %1"
+msgstr ""
+
+#: contents/ui/controllers/CostController.qml
+msgid "codexbar cost returned an unsupported JSON payload."
+msgstr ""
+
+#: contents/ui/controllers/CostController.qml
+msgid "Loading cost data timed out. Try again."
+msgstr ""
+
+#: contents/ui/controllers/ManagedCliController.qml
+msgid "Preparing the managed CLI…"
+msgstr ""
+
+#: contents/ui/controllers/ManagedCliController.qml
+msgid "Managed CLI %1 is installed."
+msgstr ""
+
+#: contents/ui/controllers/ManagedCliController.qml
+msgid "Managed CLI %1 is ready."
+msgstr ""
+
+#: contents/ui/controllers/ManagedCliController.qml
+msgid "Restored CLI %1. Automatic updates will skip the replaced version."
+msgstr ""
+
+#: contents/ui/controllers/ManagedCliController.qml
+msgid "No managed CLI installed."
+msgstr ""
+
+#: contents/ui/controllers/ManagedCliController.qml
+msgid "Select the managed CLI before updating it."
+msgstr ""
+
+#: contents/ui/controllers/ManagedCliController.qml
+msgid "Another widget is updating the managed CLI. Try again shortly."
+msgstr ""
+
+#: contents/ui/controllers/ManagedCliController.qml
+msgid "No previous CLI version is available."
+msgstr ""
+
+#: contents/ui/controllers/ManagedCliController.qml
+msgid "Could not reach the release server. Try again later."
+msgstr ""
+
+#: contents/ui/controllers/ManagedCliController.qml
+msgid "No official CLI build is available for this system."
+msgstr ""
+
+#: contents/ui/controllers/ManagedCliController.qml
+msgid "The downloaded CLI failed verification and was discarded."
+msgstr ""
+
+#: contents/ui/controllers/ManagedCliController.qml
+msgid ""
+"The existing managed CLI could not be verified. Choose another CLI in "
+"Settings > Diagnostics."
+msgstr ""
+
+#: contents/ui/controllers/ManagedCliController.qml
+msgid ""
+"Could not prepare the managed CLI. Check the installed version and try again."
+msgstr ""
+
+#: contents/ui/controllers/SessionsController.qml
+msgid "codexbar sessions did not return JSON."
+msgstr ""
+
+#: contents/ui/controllers/SessionsController.qml
+msgid "Could not parse codexbar sessions JSON: %1"
+msgstr ""
+
+#: contents/ui/controllers/SessionsController.qml
+msgid "codexbar sessions returned an unsupported JSON payload."
+msgstr ""
+
+#: contents/ui/controllers/SessionsController.qml
+msgid "Loading sessions timed out. Try again."
+msgstr ""
+
+#: contents/ui/controllers/UpdateNotificationsController.qml
+msgid "Usage or status changed. Open CodexBar for details."
+msgstr ""
+
+#: contents/ui/controllers/UpdateNotificationsController.qml
+msgid "CodexBar widget update available"
+msgstr ""
+
+#: contents/ui/controllers/UpdateNotificationsController.qml
+msgid "Version %1 is available."
+msgstr ""
+
+#: contents/ui/controllers/UpdateNotificationsController.qml
+msgid "A new widget version is available."
+msgstr ""
+
+#: contents/ui/controllers/UpdateNotificationsController.qml
+msgid "CodexBar widget update installed"
+msgstr ""
+
+#: contents/ui/controllers/UpdateNotificationsController.qml
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Restart Plasma to apply the new widget version."
+msgstr ""
+
+#: contents/ui/controllers/UpdateNotificationsController.qml
+msgid "Version %1 was installed. %2"
+msgstr ""
+
+#: contents/ui/controllers/UpdateNotificationsController.qml
+msgid "A widget update was installed. %1"
+msgstr ""
+
+#: contents/ui/controllers/UpdateNotificationsController.qml
+msgid "CodexBar CLI release available"
+msgstr ""
+
+#: contents/ui/controllers/UpdateNotificationsController.qml
+msgid "Upstream CLI %1 is available. Update using your installation method."
+msgstr ""
+
+#: contents/ui/controllers/UsageController.qml
+msgid "codexbar did not return JSON."
+msgstr ""
+
+#: contents/ui/controllers/UsageController.qml
+msgid "Loading usage timed out. Try again."
+msgstr ""
+
+#: contents/ui/controllers/UsageController.qml
+msgid "Loading provider configuration timed out. Try again."
+msgstr ""
+
+#: contents/ui/controllers/UsageController.qml
+msgid "Could not parse CodexBar provider configuration: %1"
+msgstr ""
+
+#: contents/ui/controllers/UsageController.qml
+msgid "Could not parse codexbar JSON: %1"
+msgstr ""
+
+#: contents/ui/controllers/UsageController.qml
+msgid "Could not load CodexBar provider configuration."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Widget updater script is missing from the installed package."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Widget updater is missing a required tool."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Widget updater is missing the required tool: %1"
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "The installed widget metadata is invalid."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Could not fetch widget release metadata from GitHub."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Widget release metadata is invalid."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "The available widget release is not immutable."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Could not download the widget release."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Widget release integrity verification failed."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "The widget package does not match the release."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "The widget package could not be installed."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "The widget updater command is invalid."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Widget update check failed."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Checking for widget updates…"
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Widget update failed."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Widget update operation timed out."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Widget update check returned no data."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Could not parse widget update JSON: %1"
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "A widget update is available."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Widget update %1 is available."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Widget update %1 installed. %2"
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Widget update installed. %1"
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Widget is up to date."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Widget update skipped."
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Unknown widget update status: %1"
+msgstr ""
+
+#: contents/ui/controllers/WidgetUpdateController.qml
+msgid "Widget updater response exceeded the supported size."
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Updated %1"
+msgstr ""
+
+#: contents/ui/main.qml scripts/smoke/Capture.qml
+msgid "Showing last known usage"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Cached usage has expired. Refresh to try again."
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Last known usage, just now"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Last known usage, %1 ago"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Just now"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "%1 minute ago"
+msgid_plural "%1 minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/main.qml
+msgid "%1 hour ago"
+msgid_plural "%1 hours ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/main.qml
+msgid "%1 day ago"
+msgid_plural "%1 days ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contents/ui/main.qml scripts/smoke/Capture.qml
+msgid "Details hidden by privacy mode."
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Account %1"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Model %1"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Project %1"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Account hidden"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "No usage yet"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Limits not available"
+msgstr ""
+
+#: contents/ui/main.qml scripts/smoke/Capture.qml
+msgid "Plan expires on %1"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Plan renews on %1"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Extra"
+msgstr ""
+
+#: contents/ui/main.qml scripts/smoke/Capture.qml
+msgid "Reset unavailable"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Partial outage"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Major outage"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Critical issue"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Maintenance"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Status unknown"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Critical"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Major"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Issue"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Maint."
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Provider"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Accounts…"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Loading accounts…"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Usage Dashboard"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Status Page"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Changelog"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "About CodexBar"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Add Account…"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Switch Account…"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Open Devin…"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Open Droid in Browser…"
+msgstr ""
+
+#: contents/ui/main.qml
+msgctxt ""
+"BCP 47 language tag of this translation, such as it or pt-BR. AI Insights "
+"are written in this language."
+msgid "en"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "Included plan"
+msgstr ""
+
+#: contents/ui/main.qml
+msgid "%1 provider"
+msgid_plural "%1 providers"
+msgstr[0] ""
+msgstr[1] ""
