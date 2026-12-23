@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      https://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="usageCache" type="String">
+      <label>Redacted last-known quota cache for the current configuration.</label>
+      <default></default>
+    </entry>
+    <entry name="commandPath" type="String">
+      <label>Path to the codexbar command.</label>
+      <default>codexbar</default>
+    </entry>
+    <entry name="provider" type="String">
+      <label>Optional provider id passed to codexbar.</label>
+      <default></default>
+    </entry>
+    <entry name="source" type="String">
+      <label>Optional CodexBar provider source override.</label>
+      <default></default>
+    </entry>
+    <entry name="refreshOnOpen" type="Bool">
+      <label>Refresh quota data when opening the popup.</label>
+      <default>true</default>
+    </entry>
+    <entry name="privacyMode" type="Bool">
+      <label>Hide personal information in the widget.</label>
+      <default>false</default>
+    </entry>
+    <entry name="showPopupPace" type="Bool">
+      <label>Show pace forecasts in the popup.</label>
+      <default>true</default>
+    </entry>
+    <entry name="showPopupCredits" type="Bool">
+      <label>Show credits and extra usage in the popup.</label>
+      <default>true</default>
+    </entry>
+    <entry name="showPopupProviderDetails" type="Bool">
+      <label>Show provider detail rows and charts in the popup.</label>
+      <default>true</default>
+    </entry>
+    <entry name="refreshInterval" type="Int">
+      <label>Refresh interval in seconds.</label>
+      <default>300</default>
+      <min>0</min>
+      <max>3600</max>
+    </entry>
+    <entry name="includeStatus" type="Bool">
+      <label>Fetch provider service status.</label>
+      <default>false</default>
+    </entry>
+    <entry name="costUsageEnabled" type="Bool">
+      <label>Load local usage and spend history.</label>
+      <default>true</default>
+    </entry>
+    <entry name="identifiedTokensEnabled" type="Bool">
+      <label>Show the manual identified Codex token subtotal.</label>
+      <default>false</default>
+    </entry>
+    <entry name="identifiedTokensSshHost" type="String">
+      <label>Optional SSH host for an explicitly requested identified subtotal.</label>
+      <default></default>
+    </entry>
+    <entry name="identifiedTokensHistoryDays" type="Int">
+      <label>Independent identified-token window in UTC days.</label>
+      <default>30</default>
+      <min>1</min>
+      <max>365</max>
+    </entry>
+    <entry name="costHistoryDays" type="Int">
+      <label>Local usage and spend history window in days.</label>
+      <default>30</default>
+      <min>1</min>
+      <max>365</max>
+    </entry>
+    <entry name="costHistoryPeriod" type="String">
+      <label>Calendar history period: empty for the day window, month-to-date, or all.</label>
+      <default></default>
+    </entry>
+    <entry name="costHistoryMetric" type="String">
+      <label>Cost history chart metric: cost or tokens.</label>
+      <default>cost</default>
+    </entry>
+    <entry name="usageBarsShowUsed" type="Bool">
+      <label>Show usage bars as percent used instead of percent left.</label>
+      <default>true</default>
+    </entry>
+    <entry name="showQuotaWarningMarkers" type="Bool">
+      <label>Show quota warning indicators on usage meters.</label>
+      <default>true</default>
+    </entry>
+    <entry name="quotaWarningPercent" type="Int">
+      <label>Used percent that raises a quota warning.</label>
+      <default>80</default>
+      <min>1</min>
+      <max>99</max>
+    </entry>
+    <entry name="quotaCriticalPercent" type="Int">
+      <label>Used percent that raises a critical quota warning.</label>
+      <default>95</default>
+      <min>1</min>
+      <max>100</max>
+    </entry>
+    <entry name="enableNotifications" type="Bool">
+      <label>Enable Plasma notifications.</label>
+      <default>true</default>
+    </entry>
+    <entry name="notifyStatusIncidents" type="Bool">
+      <label>Notify when provider status incidents appear or change.</label>
+      <default>true</default>
+    </entry>
+    <entry name="notifyQuotaWarnings" type="Bool">
+      <label>Notify when usage crosses quota warning thresholds.</label>
+      <default>true</default>
+    </entry>
+    <entry name="notifyPredictivePaceWarnings" type="Bool">
+      <label>Notify when CLI pace data predicts quota exhaustion before reset.</label>
+      <default>false</default>
+    </entry>
+    <entry name="notifyLimitResets" type="Bool">
+      <label>Notify when a heavily used limit resets back to empty.</label>
+      <default>false</default>
+    </entry>
+    <entry name="cliAutomaticUpdates" type="Bool">
+      <label>Automatically update the selected widget-managed CLI daily.</label>
+      <default>false</default>
+    </entry>
+    <entry name="cliUpdateChecksEnabled" type="Bool">
+      <label>Check upstream CLI releases daily.</label>
+      <default>false</default>
+    </entry>
+    <entry name="cliUpdateNotificationsEnabled" type="Bool">
+      <label>Notify when an upstream CLI release is available.</label>
+      <default>true</default>
+    </entry>
+    <entry name="cliUpdateLastCheck" type="String">
+      <label>Last successful upstream CLI release check.</label>
+      <default></default>
+    </entry>
+    <entry name="cliUpdateLastNotifiedVersion" type="String">
+      <label>Last announced upstream CLI release.</label>
+      <default></default>
+    </entry>
+    <entry name="updateChecksEnabled" type="Bool">
+      <label>Check for widget updates.</label>
+      <default>true</default>
+    </entry>
+    <entry name="updateNotificationsEnabled" type="Bool">
+      <label>Notify when widget updates are available.</label>
+      <default>true</default>
+    </entry>
+    <entry name="autoUpdateEnabled" type="Bool">
+      <label>Install widget updates automatically.</label>
+      <default>true</default>
+    </entry>
+    <entry name="autoUpdateIntervalHours" type="Int">
+      <label>Widget update check interval in hours.</label>
+      <default>24</default>
+      <min>1</min>
+      <max>168</max>
+    </entry>
+    <entry name="autoUpdateLastCheck" type="String">
+      <label>Last widget update check timestamp.</label>
+      <default></default>
+    </entry>
+    <entry name="widgetUpdateLastStatus" type="String">
+      <label>Last widget update status.</label>
+      <default></default>
+    </entry>
+    <entry name="widgetUpdateLastError" type="String">
+      <label>Last widget update error.</label>
+      <default></default>
+    </entry>
+    <entry name="widgetUpdateAvailableVersion" type="String">
+      <label>Newer widget version found by the last update check.</label>
+      <default></default>
+    </entry>
+    <entry name="widgetUpdateRequest" type="String">
+      <label>Manual widget update requested from settings: check, install, or running:mode.</label>
+      <default></default>
+    </entry>
+    <entry name="lastNotifiedUpdateVersion" type="String">
+      <label>Last widget version the user was notified about.</label>
+      <default></default>
+    </entry>
+    <entry name="menuBarDisplayMode" type="String">
+      <label>Panel text display mode.</label>
+      <default>percent</default>
+    </entry>
+    <entry name="showPopupTabLabels" type="Bool">
+      <label>Show text labels in the popup tab bar.</label>
+      <default>true</default>
+    </entry>
+    <entry name="providerOrder" type="String">
+      <label>Ordered provider identifiers used by the widget.</label>
+      <default></default>
+    </entry>
+    <entry name="resetTimesShowAbsolute" type="Bool">
+      <label>Show reset times as absolute local times.</label>
+      <default>false</default>
+    </entry>
+    <entry name="showProviderChangelogs" type="Bool">
+      <label>Show provider changelog links.</label>
+      <default>false</default>
+    </entry>
+    <entry name="showProviderInPanel" type="Bool">
+      <label>Show the provider name in the panel.</label>
+      <default>false</default>
+    </entry>
+    <entry name="panelStyle" type="String">
+      <label>Panel appearance: standard or minimal.</label>
+      <default>standard</default>
+    </entry>
+    <entry name="showPercentInPanel" type="Bool">
+      <label>Show the selected usage text in the panel.</label>
+      <default>false</default>
+    </entry>
+    <entry name="showMultiProviderInPanel" type="Bool">
+      <label>Show provider meters in the panel.</label>
+      <default>true</default>
+    </entry>
+    <entry name="panelElementOrder" type="String">
+      <label>Ordered panel element identifiers.</label>
+      <default>identity,status,text,meters</default>
+    </entry>
+    <entry name="panelQuotaLane" type="String">
+      <label>Panel quota: auto shows primary and secondary meters with automatic text; explicit lanes show one quota.</label>
+      <default>auto</default>
+    </entry>
+    <entry name="panelVisibilityRules" type="String">
+      <label>Visibility conditions for panel text and individual provider meters.</label>
+      <default>{}</default>
+    </entry>
+    <entry name="panelProviderIDs" type="String">
+      <label>Comma-separated provider ids shown in the panel; empty shows every enabled provider.</label>
+      <default></default>
+    </entry>
+    <entry name="autoSelectProvider" type="Bool">
+      <label>Auto-select the highest-usage provider.</label>
+      <default>false</default>
+    </entry>
+    <entry name="overviewProviderIDs" type="String">
+      <label>Comma-separated provider ids shown in the Overview tab.</label>
+      <default></default>
+    </entry>
+    <entry name="popupHiddenDetailSections" type="String">
+      <label>JSON list of provider IDs and title digests for hidden popup detail sections</label>
+      <default></default>
+    </entry>
+    <entry name="popupHiddenUsageRows" type="String">
+      <label>JSON list of provider quota rows hidden in the popup.</label>
+      <default></default>
+    </entry>
+    <entry name="showCreditsInPanel" type="Bool">
+      <label>Show credits in the panel when available.</label>
+      <default>false</default>
+    </entry>
+    <entry name="providerConfigRevision" type="Int">
+      <label>Internal revision bumped when provider enablement changes.</label>
+      <default>0</default>
+    </entry>
+    <entry name="aiInsightsEnabled" type="Bool">
+      <label>Generate optional AI Insights; disabled means no AI requests or processes.</label>
+      <default>false</default>
+    </entry>
+    <entry name="aiInsightsProvider" type="String">
+      <label>AI Insights provider: ollama, openrouter, or openai.</label>
+      <default>ollama</default>
+    </entry>
+    <entry name="aiInsightsModel" type="String">
+      <label>AI Insights model identifier for the selected provider.</label>
+      <default></default>
+    </entry>
+    <entry name="aiInsightsOllamaEndpoint" type="String">
+      <label>Ollama base URL; plain HTTP is accepted only for this computer.</label>
+      <default>http://localhost:11434</default>
+    </entry>
+    <entry name="aiInsightsOpenRouterZdr" type="Bool">
+      <label>Route OpenRouter AI Insights only to Zero Data Retention endpoints.</label>
+      <default>true</default>
+    </entry>
+    <entry name="aiInsightsIntervalHours" type="Int">
+      <label>Automatic AI Insights interval in hours; 0 generates only on request.</label>
+      <default>0</default>
+      <min>0</min>
+      <max>24</max>
+    </entry>
+    <entry name="aiInsightsCache" type="String">
+      <label>Internal last generated AI insight with its provider, model, language, and time.</label>
+      <default></default>
+    </entry>
+    <entry name="aiInsightsLastAttempt" type="String">
+      <label>Internal timestamp of the last AI Insights generation attempt.</label>
+      <default></default>
+    </entry>
+    <entry name="aiInsightsRateLimit" type="String">
+      <label>Internal AI Insights provider rate-limit deadline and the settings it applies to.</label>
+      <default></default>
+    </entry>
+  </group>
+</kcfg>
